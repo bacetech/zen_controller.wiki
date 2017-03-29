@@ -1,5 +1,5 @@
 
-**Automation software for Zeiss Confocal Microscopes**
+# **Automation software for Zeiss Confocal Microscopes**
 
 ![Zen Controller Logo](https://github.com/bacetech/zen_controller/blob/master/media/zen_controller_logo.png)
 
