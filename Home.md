@@ -1,7 +1,7 @@
 
 **Automation software for Zeiss Confocal Microscopes**
 
-http://zen-controller.googlecode.com/hg/media/zen_controller_logo.png
+![](https://github.com/bacetech/zen_controller/blob/master/media/zen_controller_screenshot.png)
 
 **A TCP/IP Programmatic Automation Interface for Zeiss Zen Confocal Laser Scanning Microscope Systems.**
 
